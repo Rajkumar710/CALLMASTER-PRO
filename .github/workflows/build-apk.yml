@@ -31,6 +31,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp project/app/build/outputs/apk/debug/app-debug.apk CALLMASTER-PRO-v1.1.apk
-          gh release delete v1.1 -y || true
-          gh release create v1.1 CALLMASTER-PRO-v1.1.apk --title "CALLMASTER PRO v1.1" --notes "Fixed Android APK build"
+          cp project/app/build/outputs/apk/debug/app-debug.apk CALLMASTER-PRO-v2.0.apk
+          gh release delete v2.0 -y || true
+          gh release create v2.0 CALLMASTER-PRO-v2.0.apk --title "CALLMASTER PRO v2.0" --notes "Auto call recording (microphone), manual number rules, 3-tab UI, seekbar player, favorites/notes, PIN lock, and Vosk TXT export."
