@@ -31,6 +31,6 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp project/app/build/outputs/apk/debug/app-debug.apk CALLMASTER-PRO-v2.0.apk
-          gh release delete v2.0 -y || true
-          gh release create v2.0 CALLMASTER-PRO-v2.0.apk --title "CALLMASTER PRO v2.0" --notes "Auto call recording (microphone), manual number rules, 3-tab UI, seekbar player, favorites/notes, PIN lock, and Vosk TXT export."
+          cp project/app/build/outputs/apk/debug/app-debug.apk CALLMASTER-PRO-v2.2.apk
+          gh release delete v2.2 -y || true
+          gh release create v2.2 CALLMASTER-PRO-v2.2.apk --title "CALLMASTER PRO v2.2" --notes "Interactive floating call prompt ('Call recording karna chahte ho?'), heads-up notification, Android 15 safe foreground start, plus all v2.0 features."
