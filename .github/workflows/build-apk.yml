@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o CALLMASTER_PRO_Fixed_Android_Project.zip -d project
+        run: base64 -d project_bundle.txt > project.zip && unzip -o project.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
